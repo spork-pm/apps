@@ -1,16 +1,16 @@
 {
-    "version": "26.2.5.2",
+    "version": "26.3.0",
     "description": "Free universal database tool and SQL client",
     "homepage": "https://dbeaver.io/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-macos-aarch64.dmg",
-            "hash": "sha256:84aa5edce7f78aa7c9bac8204956968cbdc6e194208a5654134ccbc6e29af60e"
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-macos-aarch64.dmg",
+            "hash": "sha256:039e17ab96283211c8a649da4612036f305fe51978c84e4f7bf171cc95ec7eda"
         },
         "x86_64": {
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-macos-x86_64.dmg",
-            "hash": "sha256:3cb503a14172e29916a6526fc472f75c5ee94603a8688fc9751d20de6416a08f"
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-macos-x86_64.dmg",
+            "hash": "sha256:50482819bc13f917c248f415d63c0a9731e85bff05c5e10b48803ff9149dc5dc"
         }
     },
     "app": "DBeaver.app",
