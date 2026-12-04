@@ -1,16 +1,16 @@
 {
-    "version": "1.19.6",
+    "version": "2.4.4",
     "description": "The open source coding agent",
     "homepage": "https://opencode.ai/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-arm64.zip",
-            "hash": "sha256:4b0b300ed506a8ecea2b67ef36e8791b0e71a8ad173e978860da48b75b59e43c"
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-arm64.zip",
+            "hash": "sha256:3ef8666a623635109bea3fda8b4608efe3a6a5272188f7924715cd15d4018414"
         },
         "x86_64": {
-            "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-x64.zip",
-            "hash": "sha256:e7cc1915e6e9c3e0cf821378fb73a6dcb11cba03860eea0ad775ba554636a1c6"
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-x64.zip",
+            "hash": "sha256:c0ecadf211aaf98ae441299a6392f22f282e3c4fe5502f2f3ec9c326cbdb65de"
         }
     },
     "app": "OpenCode.app",
