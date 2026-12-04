@@ -8,7 +8,7 @@
     "app": "Ghostty.app",
     "checkver": {
         "url": "https://ghostty.org/download",
-        "regex": "Version ([\\d.]+)"
+        "regex": "https://release.files.ghostty.org/([\\d.]+)/Ghostty.dmg"
     },
     "autoupdate": {
         "url": "https://release.files.ghostty.org/$version/Ghostty.dmg"
