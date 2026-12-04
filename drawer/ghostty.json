@@ -1,0 +1,16 @@
+{
+    "version": "1.4.0",
+    "description": "Fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration",
+    "homepage": "https://ghostty.org/",
+    "license": "MIT",
+    "url": "https://release.files.ghostty.org/1.4.0/Ghostty.dmg",
+    "hash": "sha256:3a02075dbd24318d778426af41dee5507d53ecc4578ede96912ec9ce6d18d3e8",
+    "app": "Ghostty.app",
+    "checkver": {
+        "url": "https://ghostty.org/download",
+        "regex": "Version ([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://release.files.ghostty.org/$version/Ghostty.dmg"
+    }
+}
