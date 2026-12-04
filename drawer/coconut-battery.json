@@ -1,10 +1,10 @@
 {
-    "version": "4.4.1-275",
+    "version": "4.4.2-277",
     "description": "Battery health and status monitoring tool for Mac",
     "homepage": "https://www.coconut-flavour.com/coconutbattery/",
     "license": "Proprietary",
-    "url": "https://www.coconut-flavour.com/downloads/coconutBattery_441_275.zip",
-    "hash": "sha256:4aff5e5a481fc0878250f80436fa952fbdc12bad44e8597e62ea6bb9a9988de0",
+    "url": "https://www.coconut-flavour.com/downloads/coconutBattery_442_277.zip",
+    "hash": "sha256:01e9a05f5e6ccf46c71627e659c75e9023cfcff68891814c9099c8f44b06372e",
     "app": "coconutBattery.app",
     "checkver": {
         "url": "https://coconut-flavour.com/updates/coconutBattery_4.xml",
