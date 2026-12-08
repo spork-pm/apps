@@ -1,0 +1,14 @@
+{
+    "version": "7.12.4",
+    "homepage": "https://trustbuilder.com/plateforme/authentification-forte-mfa/",
+    "url": "https://download.trustbuilder.com/wp-content/uploads/Authenticator-macOS-7.12.4-setup.pkg",
+    "hash": "sha256:71a90ee61ea60ef2a39ed666599d64b361f88268607461742bb8167375d6ca2c",
+    "app": "Authenticator.app",
+    "checkver": {
+        "url": "https://trustbuilder.com/plateforme/authentification-forte-mfa/",
+        "regex": "macOS (\\d+\\.\\d+\\.\\d+)"
+    },
+    "autoupdate": {
+        "url": "https://download.trustbuilder.com/wp-content/uploads/Authenticator-macOS-$version-setup.pkg"
+    }
+}
