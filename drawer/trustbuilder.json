@@ -2,6 +2,7 @@
     "version": "7.12.4",
     "description": "TrustBuilder Authenticator is a Multi-Factor Authentication app",
     "homepage": "https://trustbuilder.com/plateforme/authentification-forte-mfa/",
+    "license": "Proprietary",
     "url": "https://download.trustbuilder.com/wp-content/uploads/Authenticator-macOS-7.12.4-setup.pkg",
     "hash": "sha256:71a90ee61ea60ef2a39ed666599d64b361f88268607461742bb8167375d6ca2c",
     "app": "Authenticator.app",
