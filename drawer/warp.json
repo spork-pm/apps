@@ -1,0 +1,17 @@
+{
+    "version": "0.2026.12.02.08.21.stable_02",
+    "homepage": "https://warp.dev",
+    "description": "Warp combines a modern terminal, coding agents, cloud automation, and software factories for teams that build and ship software.",
+    "license": "Proprietary",
+    "url": "https://releases.warp.dev/stable/v0.2026.12.02.08.21.stable_02/Warp.dmg",
+    "hash": "sha256:b75b4518947d78c7c1eeb313809e43f3c5d5973a26d4c1e3873475f175eb8cb1",
+    "app": "Warp.app",
+    "checkver": {
+        "url": "https://releases.warp.dev/channel_versions.json",
+        "jsonpath": "$.stable.version",
+        "regex": "v(?<version>.+)"
+    },
+    "autoupdate": {
+        "url": "https://releases.warp.dev/stable/v$matchVersion/Warp.dmg"
+    }
+}
