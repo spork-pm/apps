@@ -14,6 +14,12 @@
         }
     },
     "app": "Zed.app",
+    "bin": [
+        [
+            "Zed.app/Contents/MacOS/cli",
+            "zed"
+        ]
+    ],
     "checkver": {
         "github": "zed-industries/zed"
     },
