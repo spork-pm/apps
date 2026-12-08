@@ -1,0 +1,31 @@
+{
+    "version": "1.6.5",
+    "description": "A native, beautiful terminal app",
+    "homepage": "https://otty.sh",
+    "license": "Proprietary",
+    "architecture": {
+        "arm64": {
+            "url": "https://downloads.otty.sh/macos/Otty-1.6.5-arm64.zip",
+            "hash": "sha256:9d993fbaac239d05b1e701469790afb6755eae99679ea118c15a87056b8bded5"
+        },
+        "x86_64": {
+            "url": "https://downloads.otty.sh/macos/Otty-1.6.5-x86_64.zip",
+            "hash": "sha256:aa4ae50546340b46f93bf343735147a06a529ea0b3fe2cdb20c79bdbb3e38d8f"
+        }
+    },
+    "app": "Otty.app",
+    "checkver": {
+        "url": "https://otty.sh/releases/all",
+        "regex": "Otty-([\\d.]+)-arm64.zip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://downloads.otty.sh/macos/Otty-$version-arm64.zip"
+            },
+            "x86_64": {
+                "url": "https://downloads.otty.sh/macos/Otty-$version-x86_64.zip"
+            }
+        }
+    }
+}
