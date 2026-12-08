@@ -9,9 +9,9 @@
     "checkver": {
         "url": "https://iterm2.com/downloads.html",
         "regex": "iTerm2-(?<major>[\\d]+)_(?<minor>[\\d]+)_(?<patch>[\\d]+)\\.zip",
-        "replace": "$major.$minor.$patch"
+        "replace": "${major}.${minor}.${patch}"
     },
     "autoupdate": {
-        "url": "https://iterm2.com/downloads/stable/iTerm2-$major_$minor_$patch.zip"
+        "url": "https://iterm2.com/downloads/stable/iTerm2-$matchMajor_$matchMinor_$matchPatch.zip"
     }
 }
