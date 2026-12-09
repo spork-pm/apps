@@ -1,16 +1,16 @@
 {
-    "version": "1.31.0",
+    "version": "1.32.0",
     "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. It's also open source.",
     "homepage": "https://zed.dev/",
     "license": "AGPL-3.0, Apache-2.0, GPL-3.0",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.dmg",
-            "hash": "sha256:bc101faab896a34f4f10f09ccb39edbbccc06aa4ba8b220703b6173d7284abf0"
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-aarch64.dmg",
+            "hash": "sha256:93c3534a5947ad3064ea676ffeb36750e98397b0724c9819c8abb07dbb7ceaae"
         },
         "x86_64": {
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.dmg",
-            "hash": "sha256:98abce659bd96daaa19ede1861fb99db3e6bf6c21dcb7987558375310e846350"
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-x86_64.dmg",
+            "hash": "sha256:5cd5b054c87d5610102c1a2c62e509c6314a590feb9a3c4b660dd33c132d3f8a"
         }
     },
     "app": "Zed.app",
