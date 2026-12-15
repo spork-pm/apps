@@ -1,17 +1,17 @@
 {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "description": "GitHub Copilot, an agent-native desktop development environment.",
     "homepage": "https://gh.io/app",
     "license": "Proprietary",
     "notes": "Requires an active GitHub Copilot subscription (Pro, Pro+, Business, or Enterprise) and Git installed.",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-darwin-arm64.dmg",
-            "hash": "sha256:b79a7f3802f833f3adeddd4a12c7a95f6c3764442b9bfb9bca3449e1c4650c8c"
+            "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-darwin-arm64.dmg",
+            "hash": "sha256:f965c8560e6f81d2c8b10ea1959f36259a201297a5e1c84acfe0f1c1317211bc"
         },
         "x86_64": {
-            "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-darwin-x64.dmg",
-            "hash": "sha256:721e86bc3b84a7409a9bb0208b053800cde557599b85caac76143f8008ce174a"
+            "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-darwin-x64.dmg",
+            "hash": "sha256:ae6995698f687d80c085027b611612f82f045a6f4e7f1bfecef369f214fdff3d"
         }
     },
     "app": "GitHub Copilot.app",
