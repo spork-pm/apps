@@ -8,7 +8,7 @@
     "app": "Authenticator.app",
     "checkver": {
         "url": "https://trustbuilder.com/plateforme/authentification-forte-mfa/",
-        "regex": "macOS (\\d+\\.\\d+\\.\\d+)"
+        "regex": "https://download.trustbuilder.com/wp-content/uploads/Authenticator-macOS-(\\d+\\.\\d+\\.\\d+)-setup.pkg"
     },
     "autoupdate": {
         "url": "https://download.trustbuilder.com/wp-content/uploads/Authenticator-macOS-$version-setup.pkg"
