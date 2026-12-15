@@ -1,16 +1,16 @@
 {
-    "version": "1.150.0",
+    "version": "1.151.0",
     "description": "Code editor from Microsoft, with debugging, Git integration and extensions",
     "homepage": "https://code.visualstudio.com",
     "license": "Proprietary",
     "architecture": {
         "arm64": {
-            "url": "https://update.code.visualstudio.com/1.150.0/darwin-arm64/stable#/VSCode-darwin-arm64.zip",
-            "hash": "sha256:31a90ddefe68a95eb6164aa6e34e9fcbf565ca0fd500f9135fc85629ff1a8a33"
+            "url": "https://update.code.visualstudio.com/1.151.0/darwin-arm64/stable#/VSCode-darwin-arm64.zip",
+            "hash": "sha256:8c989517a3b48e8e76e27265c82bfe37b4817919aa67d6303aa5a0e7531a6624"
         },
         "x86_64": {
-            "url": "https://update.code.visualstudio.com/1.150.0/darwin/stable#/VSCode-darwin.zip",
-            "hash": "sha256:ab9e4fff1b9c211697b417c034197f929c1ea05395919dbf06e76b9730a20669"
+            "url": "https://update.code.visualstudio.com/1.151.0/darwin/stable#/VSCode-darwin.zip",
+            "hash": "sha256:26ef6851ce3059962830f876eb754a768a588c423e4c33ef89e20e842d25e027"
         }
     },
     "app": "Visual Studio Code.app",
