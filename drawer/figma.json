@@ -1,16 +1,16 @@
 {
-    "version": "126.12.8",
+    "version": "126.13.7",
     "description": "A vector graphics editor and prototyping tool focusing on use in user interface and user experience design, with an emphasis on real-time collaboration",
     "homepage": "https://www.figma.com/",
     "license": "Proprietary",
     "architecture": {
         "arm64": {
-            "url": "https://desktop.figma.com/mac-arm/Figma-126.12.8.zip",
-            "hash": "sha256:509a12ff25844f51e0ba11b5bc2fb109b3ba9bced110f8b346f546ae26f9a25a"
+            "url": "https://desktop.figma.com/mac-arm/Figma-126.13.7.zip",
+            "hash": "sha256:1a79d5ba9ee81b4a5c0be6c0df990804f6b73a93e338b9eb305d55b357fb4f44"
         },
         "x86_64": {
-            "url": "https://desktop.figma.com/mac/Figma-126.12.8.zip",
-            "hash": "sha256:d5a292a1b80d3d9d88326a1e41470977236b409d891f28af4f22302073e119b4"
+            "url": "https://desktop.figma.com/mac/Figma-126.13.7.zip",
+            "hash": "sha256:fea9c75607ec90b7d1215fe791033e240195ce27ff53ea392c6945a9ffc2ff62"
         }
     },
     "app": "Figma.app",
