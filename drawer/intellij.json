@@ -1,17 +1,17 @@
 {
-    "version": "2026.3.1-263.8311.190",
+    "version": "2026.3.2-263.9005.84",
     "description": "Cross-Platform IDE for Java by JetBrains",
     "homepage": "https://www.jetbrains.com/idea/",
     "license": "Proprietary",
     "app": "IntelliJ IDEA.app",
     "architecture": {
         "arm64": {
-            "url": "https://download.jetbrains.com/idea/idea-2026.3.1-aarch64.dmg",
-            "hash": "sha256:89d8c21ea4022bb97f491cb8bec23e4df2290bd9cebb41591b2ca6e946f26d30"
+            "url": "https://download.jetbrains.com/idea/idea-2026.3.2-aarch64.dmg",
+            "hash": "sha256:f0adb58fcf9bf115f8d5c066684db4e84058b084055e8d3e7058fd6cda2761ba"
         },
         "x86_64": {
-            "url": "https://download.jetbrains.com/idea/idea-2026.3.1.dmg",
-            "hash": "sha256:652f448ad40200a44246ddb79f37a659858bb0d5334f161970633e0384748947"
+            "url": "https://download.jetbrains.com/idea/idea-2026.3.2.dmg",
+            "hash": "sha256:33c058cb1cd8fd93516d84f2122edc2097f0d6058dacea94ab736de90e8ad9a4"
         }
     },
     "checkver": {
