@@ -1,0 +1,30 @@
+{
+    "version": "0.5.7",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents",
+    "license": "MIT",
+    "homepage": "https://passenger-ide.net/",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/Zaneris/passenger/releases/latest/download/Passenger-macos-arm64.dmg",
+            "hash": "sha256:ede6d8aead86b345790394b874ab1a33185c1d77ab23fc0e920b22f28ba0bb4e"
+        },
+        "x86_64": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-macos-x64.dmg",
+            "hash": "sha256:b5de979b2271ae332f841863b0572632645676ae2e6dfbd648ab355545b87ff6"
+        }
+    },
+    "app": "Passenger.app",
+    "checkver": {
+        "github": "Zaneris/passenger"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/latest/download/Passenger-macos-arm64.dmg"
+            },
+            "x86_64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-macos-x64.dmg"
+            }
+        }
+    }
+}
