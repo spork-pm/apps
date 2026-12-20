@@ -1,10 +1,10 @@
 {
-    "version": "3.1.4",
+    "version": "3.1.5",
     "description": "macOS system monitor in your menu bar (open source alternative to iStat Menus)",
     "homepage": "https://github.com/exelban/stats",
     "license": "MIT",
-    "url": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
-    "hash": "sha256:93351889ad1bb2525aa239840c2c53e7f2a2f2381b806e38e87e39b0bb7dce1f",
+    "url": "https://github.com/exelban/stats/releases/download/v3.1.5/Stats.dmg",
+    "hash": "sha256:b4fb5f7a64ecb3e990d7b3158eb274acd113f0644c81babbb596b3a371cd6990",
     "app": "Stats.app",
     "checkver": {
         "github": "exelban/stats"
