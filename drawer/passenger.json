@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://github.com/Zaneris/passenger/releases/latest/download/Passenger-macos-arm64.dmg"
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-macos-arm64.dmg"
             },
             "x86_64": {
-                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-macos-x64.dmg"
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-macos-x64.dmg"
             }
         }
     }
