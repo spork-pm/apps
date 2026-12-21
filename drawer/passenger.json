@@ -5,11 +5,11 @@
     "homepage": "https://passenger-ide.net/",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/Zaneris/passenger/releases/latest/download/Passenger-macos-arm64.dmg",
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.8/Passenger-macos-arm64.dmg",
             "hash": "sha256:3c4e4f0c2315131bef877134cc56f55e4c8fc7180a72a0551091f0c365e3a07e"
         },
         "x86_64": {
-            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-macos-x64.dmg",
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.8/Passenger-macos-x64.dmg",
             "hash": "sha256:b5de979b2271ae332f841863b0572632645676ae2e6dfbd648ab355545b87ff6"
         }
     },
