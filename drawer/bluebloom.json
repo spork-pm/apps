@@ -1,10 +1,10 @@
 {
-    "version": "1.1.2",
+    "version": "1.2.0",
     "description": "macOS menu bar app that streams your Mac's audio to Bluetooth headphones with LDAC, aptX HD, aptX, AAC or SBC — better codecs than macOS uses on its own",
     "homepage": "https://github.com/jonathanlu98/bluebloom",
     "license": "MIT",
-    "url": "https://github.com/jonathanlu98/bluebloom/releases/download/v1.1.2/BlueBloom-1.1.2.dmg",
-    "hash": "sha256:63c4dfb155f5480908bb367d170124b8b8e81a78508978af628f6cf02e9cbb8a",
+    "url": "https://github.com/jonathanlu98/bluebloom/releases/download/v1.2.0/BlueBloom-1.2.0.dmg",
+    "hash": "sha256:c2b5dd50ac299820326adbfc8f2cbc046709a7fd26094e3954c2f9abb0f34dd0",
     "app": "BlueBloom.app",
     "checkver": {
         "github": "jonathanlu98/bluebloom"
