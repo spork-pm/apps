@@ -1,10 +1,10 @@
 {
-    "version": "1.15.1",
+    "version": "1.16.2",
     "description": "Private and flexible note-taking app built on Markdown files",
     "homepage": "https://obsidian.md",
     "license": "Proprietary",
-    "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.dmg",
-    "hash": "sha256:e05c7e3e2262b14c965bb246dcb74a30fc9098bd669e42957c4d9f788d04fdf4",
+    "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.dmg",
+    "hash": "sha256:fbe15c03e21526a54c8a770de4abbb3fa8b9771bdb8db5a6084c6b0ec50ec81c",
     "app": "Obsidian.app",
     "checkver": {
         "github": "obsidianmd/obsidian-releases",
