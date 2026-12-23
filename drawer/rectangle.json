@@ -1,10 +1,10 @@
 {
-    "version": "2.0.6",
+    "version": "2.0.7",
     "description": "Move and resize windows with keyboard shortcuts and snap areas",
     "homepage": "https://rectangleapp.com",
     "license": "MIT",
-    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
-    "hash": "sha256:139cf4dc8ad8602ec942b72a10d0758b24619196246546bd3fb96f0299d6b8af",
+    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.7/Rectangle2.0.7.dmg",
+    "hash": "sha256:b01cbc6308cbaa9130c80dd51e326abe404eda78e1485c5f090167270173827a",
     "app": "Rectangle.app",
     "notes": "Grant Rectangle Accessibility access in System Settings > Privacy & Security when it asks.",
     "checkver": {
