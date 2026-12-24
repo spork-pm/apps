@@ -1,10 +1,10 @@
 {
-    "version": "1.0.26",
+    "version": "1.0.27",
     "description": "Jetty Pro creates customizable Dock-like floating palettes",
     "homepage": "https://hypercritical.co/jetty-pro/",
     "license": "Proprietary",
     "url": "https://hypercritical.co/jetty-pro/downloads/Jetty%20Pro.zip",
-    "hash": "sha256:1ccb53d7f735e1485a419b62363fdcde6cf8fd1fe27c8af4e996826da9ee3c4f",
+    "hash": "sha256:d5e4c92bb3c050737626ced4b744b765aeae8c0ea5eafcc6e84387e0812d64b8",
     "app": "Jetty Pro.app",
     "checkver": {
         "url": "https://hypercritical.co/jetty-pro/",
