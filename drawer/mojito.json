@@ -1,10 +1,10 @@
 {
-    "version": "1.12.1",
+    "version": "1.12.2",
     "description": "Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS",
     "homepage": "https://mojito.wells.ee/",
     "license": "Proprietary",
-    "url": "https://github.com/wr/mojito/releases/download/v1.12.1/Mojito.dmg",
-    "hash": "sha256:3dcdbac8ef9ea3ef809b2013c46cae66e0a0b3fab5a4ade579c463c24ce91792",
+    "url": "https://github.com/wr/mojito/releases/download/v1.12.2/Mojito.dmg",
+    "hash": "sha256:2e4cc2e772ecc88cc18a01a2a88bcadf47eafb19f0a07e696ae5eda795d0c8f8",
     "app": "Mojito.app",
     "checkver": {
         "github": "wr/mojito"
