@@ -1,16 +1,16 @@
 {
-    "version": "33.0.6",
+    "version": "33.0.9",
     "description": "Desktop app for drawing diagrams and flowcharts (diagrams.net)",
     "homepage": "https://www.drawio.com/",
     "license": "GPL-3.0-only",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-arm64-33.0.6.dmg",
-            "hash": "sha256:b709f8fd700e6d921dc0cb396921d4f927172f0c84f97d5dcafd7b909e63fdd4"
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-arm64-33.0.9.dmg",
+            "hash": "sha256:a9d2937b97506c23ca395a2741a4c7e809980396cf0eef0dbb692bb9f53e45c5"
         },
         "x86_64": {
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-x64-33.0.6.dmg",
-            "hash": "sha256:e4a53aa86fc1aa8b8dbfd16f47a69b8012cb8b0703affa45903bac6633d8f406"
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-x64-33.0.9.dmg",
+            "hash": "sha256:805f385f6a06b3165dc31752012f5ecb1b520cf93b9b469e715672434efcbe4d"
         }
     },
     "app": "draw.io.app",
