@@ -1,10 +1,10 @@
 {
-    "version": "1.12.2",
+    "version": "1.13.0",
     "homepage": "https://multiscreendock.fgomsan.here.now/",
     "description": "Lightweight native Swift/AppKit utility that keeps a live synchronized macOS Dock visible across all connected monitors simultaneously (including stacked upper displays).",
     "license": "MIT",
-    "url": "https://github.com/fgomsan/MultiScreenDock/releases/download/v1.12.2/MultiScreenDock-v1.12.2-macOS.zip",
-    "hash": "sha256:d2162575bfd64870c7e95fa7ecde7e01aa4d0a5ed6a729e5e3f27b46a0c6098b",
+    "url": "https://github.com/fgomsan/MultiScreenDock/releases/download/v1.13.0/MultiScreenDock-v1.13.0-macOS.zip",
+    "hash": "sha256:3694ef81c2c03d89c5522b27ffe9671e997a884130c34c40e50c33518ce5220c",
     "app": "MultiScreenDock.app",
     "checkver": {
         "github": "fgomsan/MultiScreenDock"
