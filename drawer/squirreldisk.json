@@ -1,0 +1,15 @@
+{
+    "version": "2.7.0",
+    "homepage": "https://squirreldisk.com",
+    "description": "SquirrelDisk is a disk space analyzer that helps you visualize and manage your storage.",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/adileo/squirreldisk/releases/download/v2.7.0/SquirrelDisk-macOS.dmg",
+    "hash": "sha256:3acf1bbf59ae9902fd1443da59fd7e2d55781891bae7df719f695468f34c4f4e",
+    "app": "SquirrelDisk.app",
+    "checkver": {
+        "github": "adileo/squirreldisk"
+    },
+    "autoupdate": {
+        "url": "https://github.com/adileo/squirreldisk/releases/download/v$version/SquirrelDisk-macOS.dmg"
+    }
+}
