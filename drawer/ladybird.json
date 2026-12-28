@@ -1,12 +1,12 @@
 {
-    "version": "2026.52.0",
+    "version": "2026.52.1",
     "description": "Truly independent web browser",
     "homepage": "https://ladybird.org/",
     "license": "BSD-2",
     "architecture": {
         "arm64": {
-            "url": "https://download.ladybird.org/macos/2026.52.0/ladybird-2026.52.0-macOS-arm64.dmg",
-            "hash": "sha256:7e20ada469e84aa1a3bc729f174030b9f7e64556cc5f8c784dd761d61cb770ff"
+            "url": "https://download.ladybird.org/macos/2026.52.1/ladybird-2026.52.1-macOS-arm64.dmg",
+            "hash": "sha256:6a1ea0b7777c3d54dc65327cb70439132b48209c3201ecf4a955a6592f9c9e16"
         }
     },
     "app": "Ladybird.app",
