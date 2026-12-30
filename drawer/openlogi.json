@@ -1,12 +1,12 @@
 {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "description": "Remap Logitech mouse buttons, DPI and SmartShift without Logitech Options+ (no account, no telemetry)",
     "homepage": "https://openlogi.org/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-macos-arm64.dmg",
-            "hash": "sha256:308b676d94be48c8a55f4953cd81699945d0d8740da06881d986a9f289837012"
+            "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1/OpenLogi-v0.9.1-macos-arm64.dmg",
+            "hash": "sha256:56571fbfbb1f1d6bd6165febeeb0c1b100fdf4ac76df22f349e412bdfcd294f0"
         }
     },
     "app": "OpenLogi.app",
